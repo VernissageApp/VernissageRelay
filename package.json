@@ -1,0 +1,22 @@
+{
+  "name": "vernissage-relay",
+  "version": "1.0.0",
+  "description": "A stateless WebPush-to-APNs relay for Vernissage Mobile.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node --test"
+  },
+  "keywords": [
+    "vernissage",
+    "webpush",
+    "apns",
+    "relay"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@parse/node-apn": "^8.1.0",
+    "express": "^5.2.1"
+  }
+}
